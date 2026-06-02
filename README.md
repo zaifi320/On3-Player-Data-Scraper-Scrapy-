@@ -58,7 +58,7 @@ Instead of traditional HTML scraping, this scraper uses the website’s internal
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/yourusername/on3-scraper.git
+git clone https://github.com/zaifi320/On3-Player-Data-Scraper-Scrapy-.git
 cd on3-scraper
 pip install scrapy
 ```
